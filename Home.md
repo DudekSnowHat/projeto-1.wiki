@@ -1,0 +1,1 @@
+objectivo é criar uma uma historia iterativa usando o visual studio2022 para fazer a parte do código  e alguma engine de modo similar ao twine para fazer a parte gratifica, tendo pelo 100 ramificações totais na historia para assim treinar conceitos básicos na digitação de códigos, tentando alcançar uma digitação com o mínimo de erros de sintaxe 
